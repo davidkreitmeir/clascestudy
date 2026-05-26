@@ -1,0 +1,13 @@
+# Stata
+*.smcl
+*.log
+
+# Generated tutorial outputs
+examples/data/
+examples/output/
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
